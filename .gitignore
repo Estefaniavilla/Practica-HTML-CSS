@@ -1,0 +1,16 @@
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Node (if you later add node files)
+node_modules/
+
+# Logs
+*.log
+
+# Ignore secrets
+.env
